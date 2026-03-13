@@ -1,0 +1,10 @@
+# GitHub Pages (Jekyll) configuration
+# If you enable Pages from the repository settings (docs/ folder), this will style the site.
+# For project Pages ensure 'Source: GitHub Actions' or 'Branch: main /docs' is configured.
+
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+name: Hiren Chhiba — EA & Sustainable Tech Portfolio
+title: Hiren Chhiba — Enterprise Architecture Portfolio

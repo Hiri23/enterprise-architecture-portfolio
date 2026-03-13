@@ -1,0 +1,5 @@
+ID,Title,Category,Impact,Likelihood,Mitigation,Owner,Status
+RISK-001,Identity sprawl,Security,High,Medium,Consolidate IdP + SSO + MFA,Security,Open
+RISK-002,Untagged cloud spend,Cost,Medium,High,Enforce tagging policy via policy-as-code,FinOps,Open
+RISK-003,Data retention gaps,Compliance,High,Medium,Define & enforce retention + lifecycle,Data,Open
+RISK-004,Carbon hotspots,Sustainability,Medium,Medium,Carbon-aware scheduling & region guidance,Platform,Open
