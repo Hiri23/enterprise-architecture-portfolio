@@ -1,6 +1,12 @@
 # Enterprise Architecture & Sustainable Tech Portfolio
 
-Curated portfolio by **Hiren Chhiba** showcasing enterprise architecture thinking across strategy, governance, reference architectures, and sustainable technology. This repo is designed to serve both as a **work sample** and a **starter kit** for operating an EA practice with modern cloud and sustainability principles.
+This repository contains models and frameworks used to structure enterprise technology architecture.
+
+It focuses on the alignment between infrastructure platforms, engineering capabilities and enterprise business strategy.
+
+Topics covered:
+
+• Enterprise architecture principles • Technology capability mapping • Architecture governance models • Platform operating models • Architecture decision frameworks
 
 > Focus areas: cloud strategy, architecture governance, operating model, decision records (ADRs), FinOps, Zero Trust, and sustainability-by-design.
 
