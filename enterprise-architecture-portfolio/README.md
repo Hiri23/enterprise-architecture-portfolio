@@ -19,5 +19,3 @@ Curated portfolio by **Hiren Chhiba** showcasing enterprise architecture thinkin
 ## How to reuse
 All templates and examples are generic and can be adapted to any sector. Where industry frameworks are referenced (e.g., TOGAF®, NIST CSF, FinOps, Zero Trust), this repo provides *original summaries and patterns*—you should consult the official sources before adoption.
 
-## License
-This portfolio is provided under the MIT License (see `LICENSE`).
